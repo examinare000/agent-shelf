@@ -6,7 +6,7 @@ requires-python = ">=3.14,<3.15"
 dependencies = [
     "mcp>=2.3.0",
     "anyio>=4.16.0",
-    "fastembed>=0.9.1",
+    "fastembed>=0.10.0",
     "numpy>=1.26",
     "pymupdf4llm>=2.0",
     "pymupdf>=2.2",
