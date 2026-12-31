@@ -7,8 +7,18 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    # 依存ごとに PR が分かれると週に数本出て、1 本ずつ CI とマージが要る（2026-12 は月 6〜10 本）。
+    # エコシステムごとに週 1 本へ束ねる。
+    groups:
+      uv-dependencies:
+        patterns:
+          - "*"
 
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
