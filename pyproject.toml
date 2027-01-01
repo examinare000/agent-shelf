@@ -7,7 +7,7 @@ dependencies = [
     "mcp>=2.4.1",
     "anyio>=4.16.0",
     "fastembed>=0.10.0",
-    "numpy>=1.26",
+    "numpy>=2.6.0",
     "pymupdf4llm>=2.3",
     "pymupdf>=2.2",
     "markitdown[docx,xlsx,xls,pptx]",
